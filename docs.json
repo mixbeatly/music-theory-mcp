@@ -1,0 +1,30 @@
+{
+  "name": "Music theory maths",
+  "description": "How note frequencies, cents, delay times, song length, capo positions and key mixing are calculated, with worked examples.",
+  "theme": {
+    "primary": "#0f766e"
+  },
+  "sidebar": [
+    {
+      "group": "Guide",
+      "pages": [
+        {
+          "title": "Overview",
+          "href": "/"
+        },
+        {
+          "title": "Pitch and tuning",
+          "href": "/pitch"
+        },
+        {
+          "title": "Tempo and time",
+          "href": "/tempo"
+        },
+        {
+          "title": "Keys and capos",
+          "href": "/keys"
+        }
+      ]
+    }
+  ]
+}
