@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "music-theory": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "github:mixbeatly/music-theory-mcp"
+      ]
+    }
+  }
+}
