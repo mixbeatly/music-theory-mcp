@@ -1,0 +1,36 @@
+---
+title: Tempo and time
+description: Calculate delay times from BPM, and convert between bars and minutes.
+---
+
+# Tempo and time
+
+## One beat
+
+**milliseconds per beat = 60000 ÷ BPM**
+
+At 120 BPM a beat lasts 500 ms. At 98 BPM it lasts 612.24 ms.
+
+## Delay times
+
+Start from the beat and multiply.
+
+| Note value | Multiply the beat by | At 98 BPM | At 120 BPM |
+| --- | --- | --- | --- |
+| Quarter | 1 | 612.24 ms | 500 ms |
+| Dotted eighth | 0.75 | 459.18 ms | 375 ms |
+| Eighth | 0.5 | 306.12 ms | 250 ms |
+| Eighth triplet | 0.333 | 204.08 ms | 166.67 ms |
+| Sixteenth | 0.25 | 153.06 ms | 125 ms |
+
+The dotted eighth is the bouncing guitar delay heard on many pop and rock records. It lands between your notes, not on top of them.
+
+## Bars and minutes
+
+**seconds = bars × beats per bar × 60 ÷ BPM**
+
+80 bars of 4/4 at 120 BPM last 160 seconds, or 2:40. In the other direction, a 2:30 track at 140 BPM needs 150 × 140 ÷ 240 = 87.5 bars. Round to 88, because most songs are built from blocks of 8.
+
+## Finding the tempo
+
+Tap along with a [tap tempo tool](https://mixbeatly.com/tap-tempo/) if you can hear the beat. To test a plan at the tempo you chose, build a rough loop in a [step sequencer](https://mixbeatly.com/beat-maker/) and count the bars.

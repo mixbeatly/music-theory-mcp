@@ -1,0 +1,37 @@
+---
+title: Pitch and tuning
+description: Turn notes into frequencies, frequencies into cents, and transpose chords by semitones.
+---
+
+# Pitch and tuning
+
+## From a note to a frequency
+
+Count the semitones between your note and A4, which is 440 Hz. Call that number n. Notes below A4 give a negative n.
+
+**frequency = 440 × 2^(n ÷ 12)**
+
+The top string of a guitar is E4, five semitones below A4. So the frequency is 440 × 2^(−5 ÷ 12) = 329.63 Hz.
+
+## From a frequency to cents
+
+A semitone is split into 100 cents. To see how far a pitch is from its target:
+
+**cents = 1200 × log2(measured ÷ target)**
+
+A string that reads 108 Hz is closest to A2 at 110 Hz. That gives 1200 × log2(108 ÷ 110) = −32 cents, so it is clearly flat. A reading of 445 Hz against A4 is 20 cents sharp.
+
+Within about 5 cents, most listeners hear a single note as in tune. To see the same measurement on a sung phrase, a [singing pitch checker](https://mixbeatly.com/singing-pitch-checker/) marks each moment of a recording against the nearest note.
+
+## Transposing
+
+Move every root, and every bass note after a slash, by the same number of semitones. The chord type stays the same.
+
+| Original | Up 2 | Down 1 |
+| --- | --- | --- |
+| Am | Bm | G#m |
+| F | G | E |
+| C/E | D/F# | B/D# |
+| G7 | A7 | F#7 |
+
+To hear a recording in the new key without changing its speed, load it into a [pitch shifter](https://mixbeatly.com/pitch-shifter/) and enter the same number of semitones.
