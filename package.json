@@ -1,0 +1,16 @@
+{
+  "name": "music-theory-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for musicians: note frequencies, chord transposition, delay times, song length, capo positions, scales and harmonic mixing.",
+  "type": "module",
+  "bin": { "music-theory-mcp": "server.js" },
+  "main": "theory.js",
+  "files": ["server.js", "theory.js", "README.md", "LICENSE"],
+  "scripts": { "start": "node server.js", "test": "node --test" },
+  "engines": { "node": ">=18" },
+  "homepage": "https://mixbeatly.com/",
+  "repository": { "type": "git", "url": "git+https://github.com/mixbeatly/music-theory-mcp.git" },
+  "keywords": ["mcp", "model-context-protocol", "music", "music-theory", "chords", "bpm"],
+  "license": "MIT",
+  "dependencies": { "@modelcontextprotocol/sdk": "^1.0.0", "zod": "^3.23.0" }
+}
