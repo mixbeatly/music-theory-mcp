@@ -4,9 +4,19 @@ An MCP server that gives an AI assistant exact answers to everyday music questio
 
 Language models often get this kind of arithmetic slightly wrong. These tools calculate it instead. Everything runs on your machine, with no network calls, no API key and no stored data.
 
+Made by the team behind [Mixbeatly](https://mixbeatly.com/), free music and audio tools for the browser.
+
 ## Install
 
-You need Node.js 18 or newer. Add this to your MCP client's configuration:
+You need Node.js 18 or newer.
+
+In Claude Code, this installs the server together with a small skill that tells the assistant when to use it:
+
+```
+/plugin install music-theory --marketplace mixbeatly/music-theory-mcp
+```
+
+In any other MCP client, add this to the configuration:
 
 ```json
 {
