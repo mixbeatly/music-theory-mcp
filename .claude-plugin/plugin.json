@@ -1,0 +1,21 @@
+{
+  "name": "music-theory",
+  "version": "1.0.0",
+  "description": "Exact answers to everyday music questions: note frequencies, chord transposition, delay times, song length, capo positions, scales and harmonic mixing.",
+  "author": {
+    "name": "Mixbeatly",
+    "url": "https://mixbeatly.com/"
+  },
+  "homepage": "https://mixbeatly.com/",
+  "repository": "https://github.com/mixbeatly/music-theory-mcp",
+  "license": "MIT",
+  "keywords": [
+    "music",
+    "music-theory",
+    "chords",
+    "bpm",
+    "transpose",
+    "capo",
+    "mcp"
+  ]
+}

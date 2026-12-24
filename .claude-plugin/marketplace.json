@@ -1,0 +1,26 @@
+{
+  "name": "mixbeatly",
+  "description": "Plugins for musicians from the team behind Mixbeatly.",
+  "owner": {
+    "name": "Mixbeatly",
+    "url": "https://mixbeatly.com/"
+  },
+  "plugins": [
+    {
+      "name": "music-theory",
+      "source": "./",
+      "description": "Exact answers to everyday music questions: note frequencies, chord transposition, delay times, song length, capo positions, scales and harmonic mixing.",
+      "homepage": "https://mixbeatly.com/",
+      "license": "MIT",
+      "category": "productivity",
+      "keywords": [
+        "music",
+        "music-theory",
+        "chords",
+        "bpm",
+        "transpose",
+        "capo"
+      ]
+    }
+  ]
+}
